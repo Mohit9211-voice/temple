@@ -1,0 +1,200 @@
+
+
+#cantain {
+  width: 100%px;
+    height: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #900000;
+    padding: 20px;
+}
+
+#para {
+    letter-spacing: 8px;
+    position: absolute;
+    padding-top: 25px;
+    color: white;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#p2{
+    font-size: 12px;
+    color: aliceblue;
+    padding-top: 65px;
+    color: chocolate;
+}
+#new {
+  background-color: chocolate;
+  height: 25px;
+  width: 25px;
+  
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size:0.9rem;
+}
+#para1{
+/* transform: translateY(-6px);
+margin: 0px;
+color: brown;
+position: relative; */
+ width: 24px;
+  height: 24px;
+  background-color: #d99020;
+  border-radius: 50%;
+color: brown;
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  color: #6b1a1a;
+
+
+}
+#yel{
+  height: 3px;
+  width:100% ;
+  background-color: yellow;
+}
+h2{
+color: darkred;
+  border-bottom: 2px dashed brown;
+  padding-bottom: 8px;
+}
+#maindiv{
+  padding-left: 50px;
+  padding-right: 50px;
+   width: 80vw;
+}
+#alt{
+  width: 100%;
+  height: 200px;
+  /* background-color: rgb(234, 122, 10) ; */
+  border: 3px solid rgb(198, 198, 44);
+  background-image: url(pt.png);
+  background-size: cover;
+  object-fit: contain;
+object-fit: cover;
+overflow: hidden;
+
+}
+#hare{font-size: 15px;
+  text-align: left;
+    width: 75%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #491919;
+  
+}
+#about{
+  background-color: khaki;
+  width: 100%;
+  height: 100px;
+  border-left: 10px solid rgb(240, 83, 10);;
+
+}
+#l1{
+  color: darkred;
+  padding-left: 162px;
+  padding-top: 25px;
+  letter-spacing: 3px;
+}
+#l2{ letter-spacing: 3px;
+  padding-left:235px;
+  color: darkred;
+}
+li{
+  color: rgb(125, 79, 26);
+  
+
+  font-family: Arial Black;
+  letter-spacing: 0.3px;
+  
+
+}
+table{text-align: center;
+  border-collapse: collapse;
+  color: white;
+  background-color: #900000;
+  border: 2px solid black;
+  width: 100%;
+  height: 40px;
+}
+.val{
+  background-color:white;
+color: rgb(125, 79, 26);
+}
+.im{
+  display: flex;
+  justify-content: space-between;
+}
+#d1{
+  background-image: url(kirtan.jpg);
+  width: 30%;
+  height: 125px;
+  background-color: aqua;
+border: 3px solid  rgb(198, 198, 44);
+background-size: cover;
+}
+#d2{
+  background-image: url(tulsi.jpg);
+  background-size: cover;
+  width: 30%;
+  height: 125px;
+  background-color: aqua;
+border: 3px solid  rgb(198, 198, 44);
+}
+#d3{
+  background-image: url(prasad.jpg);
+  background-size: cover;
+  width: 30%;
+  height: 125px;
+  background-color: aqua;
+border: 3px solid  rgb(198, 198, 44);
+}
+h3{
+  color: #6b1a1a;
+}
+#req{
+display: flex;
+  justify-content: space-between;
+  
+}
+input{padding: 0cm;
+  width: 63%;
+  height: 29PX;
+  border: 2px solid yellow;
+}
+button{transform: translateX(-70PX);
+  width: 25%;
+  height: 29px;
+  background-color: #f5780a;
+  color: white;
+}
+#home{
+  
+  width: 100%;
+  height: 39px;
+  background-color: #f5780a;
+  display: flex;
+    gap: 40px;
+    
+
+ justify-content: space-evenly;} 
+.anc{
+  color: white;
+  padding-top: 9px;
+}

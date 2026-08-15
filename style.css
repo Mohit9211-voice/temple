@@ -1,5 +1,11 @@
 
+/* body{
+   display: flex;
+    gap: 40px;
+    
 
+ justify-content: space-evenly;
+} */
 #cantain {
   width: 100%px;
     height: 55px;
@@ -13,6 +19,7 @@
 }
 
 #para {
+  margin: 0px;
     letter-spacing: 8px;
     position: absolute;
     padding-top: 25px;
@@ -20,7 +27,7 @@
     font-weight: bold;
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
-#p2{
+#p2{  margin: 0px;
     font-size: 12px;
     color: aliceblue;
     padding-top: 65px;
@@ -76,8 +83,8 @@ color: darkred;
   padding-bottom: 8px;
 }
 #maindiv{
-  padding-left: 50px;
-  padding-right: 50px;
+  padding-left: 10%;
+  padding-right: 10%;
    width: 80vw;
 }
 #alt{
@@ -95,7 +102,7 @@ overflow: hidden;
 #hare{font-size: 15px;
   text-align: left;
     width: 75%;
-  font-family: Arial, Helvetica, sans-serif;
+ 
   color: #491919;
   
 }
@@ -105,25 +112,29 @@ overflow: hidden;
   height: 100px;
   border-left: 10px solid rgb(240, 83, 10);;
 
+
 }
-#l1{
+#l1{font-size: 100%;
+  margin: 0;
+  overflow-wrap: break-word;
+
   color: darkred;
-  padding-left: 162px;
-  padding-top: 25px;
-  letter-spacing: 3px;
+  padding-left: 30%;
+  padding-right: 30%;
+  padding-top: 3%;
+  letter-spacing: 0.5%;
 }
-#l2{ letter-spacing: 3px;
-  padding-left:235px;
-  color: darkred;
+#l2{  color: darkred;
+  margin: 0;
+  overflow-wrap: break-word;
+
+  padding-left: 35%;
+  padding-top: 0px;
+    padding-right: 35%;
+  letter-spacing: 0.5%;
 }
 li{
   color: rgb(125, 79, 26);
-  
-
-  font-family: Arial Black;
-  letter-spacing: 0.3px;
-  
-
 }
 table{text-align: center;
   border-collapse: collapse;
@@ -193,8 +204,80 @@ button{transform: translateX(-70PX);
     gap: 40px;
     
 
- justify-content: space-evenly;} 
+ justify-content: space-evenly;
+} 
 .anc{
   color: white;
   padding-top: 9px;
+}
+@media (max-width:662px){
+  #l1{
+    padding-top: 1%;
+    font-size: 70%;
+  }
+  #l2{
+    font-size: 70%;
+  }
+  #about{
+    height:70%;
+  }
+  li{
+    font-size: 80%;
+  }
+  h2{
+    font-size: 80%;
+  }
+}
+@media(min-width:350px) and (max-width:450px){
+  #para{font-size: 70%;
+    letter-spacing: 3px;
+  }
+    #l1{
+    padding-top: 1%;
+    font-size: 70%;
+  }
+  #l2{
+    font-size: 70%;
+  }
+  #p2{
+  font-size: 10px;
+  }
+  #hare{
+    font-size:10px ;
+  }
+  button{
+    font-size: 9px;
+     height: 75%;
+  }
+  #home{
+      gap: 20px;
+  }
+  h3{
+    font-size: 13px;
+  }
+  input{border: 0cm;
+    width: 50%;
+    height: 75%;
+  }
+ 
+  /* #cantain{
+    height: 100px;
+  } */
+}
+/* @media  ( max-width: 700px) and ( max-width: 1235px){
+  #l1{
+    font-size: 16px;
+     padding-left: 20%;
+  padding-right: 20%;
+  overflow-wrap: none;
+}
+#l2{  width: 400px;
+  font-size: 16px;
+   padding-left: 25%;
+  padding-right: 25%;
+}
+} */
+ @media (min-width: 690px) and (max-width: 1235px) { 
+  #l1{ padding-left: 022%; padding-right: 22%; } 
+   #l2{ padding-left:25%; padding-right: 25%; } 
 }
